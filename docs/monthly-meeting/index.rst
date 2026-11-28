@@ -28,3 +28,4 @@ Monthly reports in chronological order.
    Aug 2026 <2026-08.md>
    Sep 2026 <2026-09.md>
    Oct 2026 <2026-10.md>
+   Nov 2026 <2026-11.md>
